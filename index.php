@@ -123,6 +123,164 @@
         overflow: hidden;
         box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
     }
+
+    /* a la une  */
+
+    .celebration-section {
+        padding: 80px 20px;
+        background: #fffaf0;
+    }
+
+    .celebration-container {
+        max-width: 1150px;
+        margin: auto;
+    }
+
+    .celebration-heading {
+        text-align: center;
+        margin-bottom: 45px;
+    }
+
+    .celebration-heading span {
+        color: #b8860b;
+        font-weight: 700;
+        letter-spacing: 3px;
+        font-size: 13px;
+    }
+
+    .celebration-heading h2 {
+        font-size: 34px;
+        color: #5b260c;
+        margin: 15px 0;
+        font-weight: 800;
+    }
+
+    .celebration-heading p {
+        color: #666;
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    /* Deux colonnes */
+    .celebration-content {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 55px;
+        align-items: center;
+    }
+
+    /* Affiche */
+    .celebration-poster {
+        text-align: center;
+    }
+
+    .celebration-poster a {
+        display: block;
+        background: white;
+        padding: 10px;
+        border-radius: 15px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .celebration-poster img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .celebration-poster small {
+        display: block;
+        margin-top: 12px;
+        color: #888;
+    }
+
+    /* Informations */
+    .celebration-info h3 {
+        font-size: 28px;
+        color: #5b260c;
+        margin-bottom: 15px;
+    }
+
+    .info-description {
+        color: #666;
+        line-height: 1.8;
+        margin-bottom: 30px;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 18px;
+        margin-bottom: 23px;
+    }
+
+    .info-icon {
+        min-width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fff0d0;
+        border-radius: 12px;
+        font-size: 23px;
+    }
+
+    .info-item h4 {
+        color: #5b260c;
+        font-size: 16px;
+        margin: 0 0 6px;
+    }
+
+    .info-item p {
+        color: #555;
+        line-height: 1.7;
+        margin: 0;
+    }
+
+    .info-item small {
+        color: #888;
+    }
+
+    .celebration-message {
+        background: #fff0d0;
+        border-left: 4px solid #c18b19;
+        padding: 18px;
+        border-radius: 5px;
+        margin-top: 25px;
+    }
+
+    .celebration-message p {
+        color: #5b260c;
+        line-height: 1.7;
+        margin: 0;
+        font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .celebration-section {
+            padding: 50px 15px;
+        }
+
+        .celebration-content {
+            grid-template-columns: 1fr;
+            gap: 35px;
+        }
+
+        .celebration-poster {
+            max-width: 430px;
+            margin: auto;
+        }
+
+        .celebration-heading h2 {
+            font-size: 26px;
+        }
+
+        .celebration-info h3 {
+            font-size: 23px;
+        }
+    }
     </style>
 </head>
 
@@ -158,6 +316,91 @@
                     <figcaption class="blockquote-footer mb-0 fw-semibold text-primary-custom mb-3">
                         Jérémie 29:11
                     </figcaption>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- A LA UNE -->
+    <section class="celebration-section" id="celebration">
+        <div class="celebration-container">
+
+            <div class="celebration-heading">
+                <span>ÉVÉNEMENT SPÉCIAL</span>
+                <h2>Grande célébration des 10 ans</h2>
+                <p>
+                    L'Église Jésus-Christ Mon Ami vous invite
+                    à célébrer une décennie de foi, de grâce et de témoignage.
+                </p>
+            </div>
+
+            <div class="celebration-content">
+
+                <!-- COLONNE GAUCHE : AFFICHE -->
+                <div class="celebration-poster">
+                    <a href="assets/images/a_la_une/affiche-10-ans.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/images/a_la_une/affiche-10-ans.jpg"
+                            alt="Affiche Grande célébration des 10 ans">
+                    </a>
+                    <small>Cliquez sur l'affiche pour l'agrandir</small>
+                </div>
+
+                <!-- COLONNE DROITE : INFORMATIONS -->
+                <div class="celebration-info">
+
+                    <h3>10 ans d'existence, ça se célèbre !</h3>
+
+                    <p class="info-description">
+                        Dix années de bénédictions, de louanges,
+                        de prières et de fidélité de Dieu.
+                        Venez partager avec nous ce moment exceptionnel
+                        de reconnaissance et de réjouissance.
+                    </p>
+
+                    <div class="info-item">
+                        <div class="info-icon">📅</div>
+                        <div>
+                            <h4>Date de l'événement</h4>
+                            <p>Dimanche 22 novembre 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div>
+                            <h4>Heure</h4>
+                            <p>De 13h30 à 19h00</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4>Lieu de la célébration</h4>
+                            <p>Avenue Loya, Commune de Bumbu</p>
+                            <small>Entre Assossa et Birmanie</small>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🙏</div>
+                        <div>
+                            <h4>Invités spéciaux</h4>
+                            <p>
+                                Maman Eunice Manyanga<br>
+                                Couple pastoral George et Georgette<br>
+                                Maman L'Or Mbongo
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="celebration-message">
+                        <p>
+                            Votre présence sera pour nous une grande joie.
+                            Ne manquez pas ce rendez-vous exceptionnel !
+                        </p>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -233,15 +476,21 @@
             <div class="row align-items-center g-4">
                 <div class="col-lg-7" data-aos="fade-right">
                     <div class="ratio ratio-16x9">
-                        <iframe src="https://www.youtube.com/embed/5dLc4AYX64o" title="Enseignement E.J.C.A." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/5dLc4AYX64o" title="Enseignement E.J.C.A."
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
                     </div>
                 </div>
                 <div class="col-lg-5" data-aos="fade-left">
                     <span class="badge bg-warning text-dark mb-2">A LA UNE</span>
-                    <h3 class="fw-bold text-primary-custom mb-3">Ordination Pastorale du Pasteur George Matiti | Cérémonie Officielle & Bénédiction</h3>
-                    <p class="text-muted mb-3">Nous vous présentons l'intégralité de la cérémonie solennelle d'Ordination du Pasteur George Matiti.
-À travers ce culte spécial, l'Église célèbre l'appel de Dieu sur la vie du Pasteur George Matiti et l'investit officiellement dans son ministère pastoral.
-Remercions le Seigneur pour ce nouveau berger et prions pour que son ministère porte du fruit en abondance.</p>
+                    <h3 class="fw-bold text-primary-custom mb-3">Ordination Pastorale du Pasteur George Matiti |
+                        Cérémonie Officielle & Bénédiction</h3>
+                    <p class="text-muted mb-3">Nous vous présentons l'intégralité de la cérémonie solennelle
+                        d'Ordination du Pasteur George Matiti.
+                        À travers ce culte spécial, l'Église célèbre l'appel de Dieu sur la vie du Pasteur George Matiti
+                        et l'investit officiellement dans son ministère pastoral.
+                        Remercions le Seigneur pour ce nouveau berger et prions pour que son ministère porte du fruit en
+                        abondance.</p>
                     <!-- <ul class="list-unstyled mb-4">
                         <li class="mb-2"><i class="fa-solid fa-circle-check text-accent me-2"></i> Orateur : Comité
                             Pastoral E.J.C.A.</li>
@@ -312,8 +561,9 @@ Remercions le Seigneur pour ce nouveau berger et prions pour que son ministère 
                     </div>
                 </div>
             </div>
-<div class="text-center">            <a href="blog.php" class="btn btn-accent mt-3 text-center"><i class="fa-brands fa-plus me-2"></i>Savoir plus</a>
-</div>
+            <div class="text-center"> <a href="blog.php" class="btn btn-accent mt-3 text-center"><i
+                        class="fa-brands fa-plus me-2"></i>Savoir plus</a>
+            </div>
         </div>
     </section>
 
