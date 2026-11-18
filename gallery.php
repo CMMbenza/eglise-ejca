@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Galerie Photos - Église Jésus-Christ Mon Ami (E.J.C.A.)</title>
   
+  <link rel="shortcut icon" href="assets/images/logo/WhatsApp Image 2026-09-17 at 17.43.10.jpeg" type="image/x-icon">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -84,7 +85,7 @@
 
       <div class="row g-4">
         <?php
-          $folder = 'images/';
+          $folder = 'assets/images/gallery/';
           $supported_format = array('gif', 'jpg', 'jpeg', 'png', 'webp', 'JPG', 'JPEG', 'PNG');$images = array();
 
           if (is_dir($folder)) {

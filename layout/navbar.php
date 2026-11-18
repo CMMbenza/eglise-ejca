@@ -47,7 +47,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
   <div class="container">
     <!-- Brand avec Logo Intégré -->
     <a class="navbar-brand d-flex align-items-center gap-2 fw-bold fs-4 animate__animated animate__fadeInLeft" href="index.php">
-      <img src="logo/WhatsApp Image 2026-09-17 at 17.43.10.jpeg" alt="Logo E.J.C.A." class="navbar-logo">
+      <img src="assets/images/logo/WhatsApp Image 2026-09-17 at 17.43.10.jpeg" alt="Logo E.J.C.A." class="navbar-logo">
       <span>E.J.C.A.</span>
     </a>
     

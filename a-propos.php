@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>À Propos - Église E.J.C.A.</title>
-    
+    <link rel="shortcut icon" href="assets/images/logo/WhatsApp Image 2026-09-17 at 17.43.10.jpeg" type="image/x-icon">
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- FontAwesome -->
@@ -125,7 +125,7 @@
                         <div class="card border-0 shadow-sm p-4 h-100 card-hover bg-white rounded-4">
                             <div class="d-flex align-items-center mb-3">
                                 <div class="profile-img-container">
-                                    <img src="https://eglise-ejca.notechgroup.com/images/WhatsApp%20Image%202026-08-28%20at%2013.01.34%20(1).jpeg"
+                                    <img src="assets/images/gallery/WhatsApp%20Image%202026-08-28%20at%2013.01.34%20(1).jpeg"
                                          class="profile-img"
                                          alt="Révérend Pasteur Georges Matiti">
                                 </div>
@@ -147,7 +147,7 @@
                         <div class="card border-0 shadow-sm p-4 h-100 card-hover bg-white rounded-4">
                             <div class="d-flex align-items-center mb-3">
                                 <div class="profile-img-container">
-                                    <img src="https://eglise-ejca.notechgroup.com/images/WhatsApp%20Image%202026-08-28%20at%2013.01.34.jpeg"
+                                    <img src="assets/images/gallery/WhatsApp%20Image%202026-08-28%20at%2013.01.34.jpeg"
                                          class="profile-img"
                                          alt="Prophétesse Georgette Makiese">
                                 </div>
